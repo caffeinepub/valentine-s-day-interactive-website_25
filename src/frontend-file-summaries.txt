@@ -1,0 +1,6 @@
+{
+  "frontend/src/App.tsx": "Main application component that renders the Valentine's Day card centered on a light pink background.",
+  "frontend/src/components/ValentineCard.tsx": "Interactive Valentine's card component with a bear face that changes to blushy/smiley after clicking \"Yes\", and a playful \"No\" button that maintains the \"Yes\" button's position by using an invisible placeholder when it switches to absolute positioning and moves to random positions within the card boundaries on hover, touch, click, or pointer interactions; displays \"Heyy Keerthana, Will You Be My Valentine?\" and instructs to send screenshot to Jagan upon acceptance.",
+  "frontend/src/index.css": "Global styles with Valentine's Day themed OKLCH color palette (light pink, romantic red) and custom animations for smooth bounce and fade-in effects.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with Valentine's Day color tokens (valentine-pink, valentine-red, valentine-dark, valentine-gray) mapped to CSS variables."
+}

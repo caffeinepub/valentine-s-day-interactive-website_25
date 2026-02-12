@@ -1,0 +1,23 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Rename Valentine card displayed names to Keerthana and Jagan",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Replace displayed names in the Valentine card question and success-state instruction while keeping all other copy, layout, animations, and behavior unchanged.",
+      "acceptanceCriteria": [
+        "In frontend/src/components/ValentineCard.tsx, the question heading reads exactly: \"Heyy Keerthana, Will You Be My Valentine?\" (with the existing heart icon preserved).",
+        "In frontend/src/components/ValentineCard.tsx, the success-state paragraph reads exactly: \"Please take a screenshot and send it to Jagan.\"",
+        "No other user-facing text, styling classes, assets, or button behavior (including the evasive \"No\" button logic) is changed."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ValentineCard.tsx",
+          "operation": "modify",
+          "description": "Update only the two displayed name strings: change the question text from \"Heyy Anu, Will You Be My Valentine?\" to \"Heyy Keerthana, Will You Be My Valentine?\" and change the success-state instruction from \"Please take a screenshot and send it to Ashin.\" to \"Please take a screenshot and send it to Jagan.\" Ensure no other text, styling/classes, assets, or button logic is modified, and do not touch any files under frontend/src/components/ui."
+        }
+      ]
+    }
+  ]
+}

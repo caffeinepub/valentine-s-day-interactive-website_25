@@ -1,0 +1,15 @@
+{
+  "backend/main.mo": "Minimal Motoko canister actor with no methods.",
+  "feature_evidence.json": "Feature evidence report describing a copy update to ValentineCard.tsx to swap displayed names.",
+  "frontend-file-summaries.txt": "Prewritten summaries of key frontend files including App, ValentineCard, global CSS, and Tailwind config.",
+  "frontend/index.css": "Tailwind base/theme variable definitions and dark‑mode mappings for layout and color tokens.",
+  "frontend/index.html": "Base HTML shell loading the React app via main.tsx.",
+  "frontend/src/App.tsx": "Root component rendering the ValentineCard centered on a themed background.",
+  "frontend/src/components/ValentineCard.tsx": "Interactive Valentine card with a movable \"No\" button, acceptance state, bear image, and updated Keerthana/Jagan text.",
+  "frontend/src/hooks/useActor.ts": "Hook that creates and refreshes a backend actor based on Internet Identity and react‑query.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Internet Identity auth provider and hook managing login, identity loading, and status states.",
+  "frontend/src/index.css": "Global styles defining Valentine color variables plus custom bounce and fade‑in animations.",
+  "frontend/src/main.tsx": "Entrypoint mounting React, providing React Query and Internet Identity contexts, and loading global CSS.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending theme colors with Valentine palette and enabling plugins for typography, container queries, and animations.",
+  "project_state.json": "Tracks project configuration, existing features, and a new request to duplicate draft 6 and update names from Anu/Ashin to Keerthana/Jagan. Includes metadata like schema version, project name, and request status."
+}

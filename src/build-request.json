@@ -1,0 +1,47 @@
+{
+  "kind": "build_request",
+  "title": "Duplicate Draft 6 content and rename Anu/Ashin to Keerthana/Jagan",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Update the Valentine card copy to replace the displayed names \"Anu\" and \"Ashin\" with \"Keerthana\" and \"Jagan\" (keep all other wording, layout, animations, and behavior identical). Specifically, change the main question text and the success-state instruction line.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Create the same duplicate of draft 6 and change the name from \"Anu\" and \"Ashin\" to \"Keerthana\" and \"Jagan\""
+        ]
+      },
+      "acceptanceCriteria": [
+        "In frontend/src/components/ValentineCard.tsx, the question heading reads exactly: \"Heyy Keerthana, Will You Be My Valentine?\" (with the existing heart icon preserved).",
+        "In frontend/src/components/ValentineCard.tsx, the success-state paragraph reads exactly: \"Please take a screenshot and send it to Jagan.\"",
+        "No other user-facing text, styling classes, assets, or button behavior (including the evasive \"No\" button logic) is changed."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify any files under frontend/src/components/ui or any paths listed as immutable by the system context.",
+    "Do not introduce new backend logic; keep the backend unchanged."
+  ],
+  "nonGoals": [
+    "Adding new pages, routes, or features beyond the name replacements.",
+    "Changing images, animations, or Tailwind theme colors."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}

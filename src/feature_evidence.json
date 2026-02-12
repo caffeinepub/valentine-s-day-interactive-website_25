@@ -1,0 +1,23 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-update-the-valentine-card-copy-to-replace-the-displayed-names-anu-and-ashin-with-keerthana-and-jagan-keep-all-other-wording-layout-animations-and-behavior-identical-specifically-change-the-main-question-text-and-the-success-state-instruction-line",
+      "featureTitle": "Update the Valentine card copy to replace the displayed names \"Anu\" and \"Ashin\" with \"Keerthana\" and \"Jagan\" (keep all other wording, layout, animations, and behavior identical). Specifically, change the main question text and the success-state instruction line.",
+      "files": [
+        "frontend/src/components/ValentineCard.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
